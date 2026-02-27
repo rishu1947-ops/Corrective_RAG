@@ -63,7 +63,7 @@ graph TD
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/rishu1947-ops/Corrective_RAG
    cd crag-assistant
    ```
 
