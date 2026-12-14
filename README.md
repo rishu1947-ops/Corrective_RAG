@@ -1,5 +1,3 @@
-# Corrective_RAG
-
 # 🧠 CRAG Assistant: Corrective Retrieval-Augmented Generation
 
 A sophisticated RAG implementation built with **LangGraph**, **Ollama**, and **Streamlit**. Unlike standard RAG, this assistant evaluates the relevance of retrieved documents and "corrects" its knowledge gap by performing web searches if the local context is insufficient.
